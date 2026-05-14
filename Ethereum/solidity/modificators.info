@@ -1,0 +1,11 @@
+// visibles only inside the smart contract
+// internal only accesible inside
+<data_type> [public | private | internal]* <variable_name>;
+
+
+// memory is temporal
+// storage kept in the blockchain
+<data_type> [memory | storage]* <variable_name>;
+
+// if the addres will recieve money will be defined payable
+address [payable]* <variable_name>;

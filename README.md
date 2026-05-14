@@ -1,3 +1,0 @@
-# BlockChain Journey
-
-## Solidity

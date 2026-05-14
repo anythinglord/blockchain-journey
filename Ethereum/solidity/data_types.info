@@ -1,0 +1,10 @@
+<data_type> <variable_name>;
+<data_type> <variable_name> = <value>;
+
+uint <variable_name>; (unsing)
+int <variable_name>;
+string <variable_name>;
+bool <variable_name>;
+bytes<x> <variable_name>;
+address <variable_name>;
+enum <enumerate_name> (enumerate_values); 
